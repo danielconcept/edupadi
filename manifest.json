@@ -1,0 +1,27 @@
+{
+  "name": "EduPadi — WAEC 2026 AI Tutor",
+  "short_name": "EduPadi",
+  "description": "Free AI-powered WAEC 2026 tutor for Nigerian SS3 students. Works offline, covers all 24 subjects.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1565C0",
+  "theme_color": "#1565C0",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='32' fill='%231565C0'/><text x='50%' y='54%' font-family='Arial,sans-serif' font-weight='900' font-size='88' fill='%23ffffff' text-anchor='middle' dominant-baseline='middle'>EP</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='80' fill='%231565C0'/><text x='50%' y='54%' font-family='Arial,sans-serif' font-weight='900' font-size='220' fill='%23ffffff' text-anchor='middle' dominant-baseline='middle'>EP</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "lang": "en",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}
